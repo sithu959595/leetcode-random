@@ -28,6 +28,9 @@ class Solution:
                 c+=1
                 if(r>=len(word)):
                     break  
+            r-=1
+            res+=c
+            c=0
 
         return res
         # while(l<len(word) or r<len(word)):
