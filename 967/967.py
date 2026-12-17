@@ -13,7 +13,9 @@ class Solution:
                     insert=last-k
                     recur((cur*10)+insert)
             else:
-                res.append(cur)
+                if(cur not in record):
+                    res.append(cur)
+                    record.add(cur)
         for i in range(1,10):
             recur(i)
         return res

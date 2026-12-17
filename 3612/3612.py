@@ -17,7 +17,9 @@ class Solution:
             elif(cur=="#"):
                 duplicate()
             elif(cur=="*"):
-                res.pop()
+                if(res):
+                    res.pop()
             else:
                 res.append(cur)
+        return "".join(res)
 

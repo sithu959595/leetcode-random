@@ -55,7 +55,7 @@ class Router:
             if(e>=len(self.h[destination])):
                 print("hi")
             if(self.h[destination][e][1]!=endTime):
-                print(hihi)
+                print("fdafds")
             # print("***")
             count-=1
         return count
